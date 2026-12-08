@@ -1,3 +1,5 @@
+**简体中文** | [English](README.en.md)
+
 # BattleCityBot
 
 **FC 红白机《坦克大战》的反应式 AI bot：零神经训练，35 关全部达标，原速实时可玩。**
