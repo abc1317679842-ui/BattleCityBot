@@ -1,0 +1,522 @@
+{
+  "bot": "gateB.mjs",
+  "protocol": {
+    "seeds": 30,
+    "repeat": 2,
+    "maxFrames": 30000
+  },
+  "weakStages": [
+    5,
+    6,
+    11,
+    13,
+    17,
+    21,
+    24,
+    27,
+    28,
+    32,
+    33,
+    34
+  ],
+  "counts": {
+    "weakFirstOk": 12,
+    "weakSecondOk": 12,
+    "nonWeakFirstOk": 23,
+    "nonWeakSecondOk": 23,
+    "totalLevels": 35
+  },
+  "allOk": true,
+  "rows": [
+    {
+      "level": 1,
+      "weak": false,
+      "first": {
+        "clears": 30,
+        "file": "eval-gateB.mjs-L1-2026-12-07T18-34-31-202Z.json"
+      },
+      "second": {
+        "clears": 30,
+        "file": "eval-gateB.mjs-L1-2026-12-07T18-34-56-918Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 2,
+      "weak": false,
+      "first": {
+        "clears": 29,
+        "file": "eval-gateB.mjs-L2-2026-12-07T18-34-26-694Z.json"
+      },
+      "second": {
+        "clears": 29,
+        "file": "eval-gateB.mjs-L2-2026-12-07T18-39-16-823Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 3,
+      "weak": false,
+      "first": {
+        "clears": 26,
+        "file": "eval-gateB.mjs-L3-2026-12-07T18-39-10-293Z.json"
+      },
+      "second": {
+        "clears": 27,
+        "file": "eval-gateB.mjs-L3-2026-12-07T18-44-19-729Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 4,
+      "weak": false,
+      "first": {
+        "clears": 28,
+        "file": "eval-gateB.mjs-L4-2026-12-07T18-38-32-395Z.json"
+      },
+      "second": {
+        "clears": 29,
+        "file": "eval-gateB.mjs-L4-2026-12-07T18-48-58-678Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 5,
+      "weak": true,
+      "first": {
+        "clears": 30,
+        "file": "eval-gateB.mjs-L5-2026-12-07T17-18-47-219Z.json"
+      },
+      "second": {
+        "clears": 30,
+        "file": "eval-gateB.mjs-L5-2026-12-07T18-49-43-653Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 6,
+      "weak": true,
+      "first": {
+        "clears": 30,
+        "file": "eval-gateB.mjs-L6-2026-12-07T17-47-41-205Z.json"
+      },
+      "second": {
+        "clears": 30,
+        "file": "eval-gateB.mjs-L6-2026-12-07T19-25-14-342Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 7,
+      "weak": false,
+      "first": {
+        "clears": 28,
+        "file": "eval-gateB.mjs-L7-2026-12-07T18-42-10-326Z.json"
+      },
+      "second": {
+        "clears": 25,
+        "file": "eval-gateB.mjs-L7-2026-12-07T18-51-38-914Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 8,
+      "weak": false,
+      "first": {
+        "clears": 30,
+        "file": "eval-gateB.mjs-L8-2026-12-07T18-44-25-567Z.json"
+      },
+      "second": {
+        "clears": 28,
+        "file": "eval-gateB.mjs-L8-2026-12-07T18-56-23-192Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 9,
+      "weak": false,
+      "first": {
+        "clears": 30,
+        "file": "eval-gateB.mjs-L9-2026-12-07T18-49-02-635Z.json"
+      },
+      "second": {
+        "clears": 28,
+        "file": "eval-gateB.mjs-L9-2026-12-07T19-02-58-151Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 10,
+      "weak": false,
+      "first": {
+        "clears": 28,
+        "file": "eval-gateB.mjs-L10-2026-12-07T18-47-38-009Z.json"
+      },
+      "second": {
+        "clears": 28,
+        "file": "eval-gateB.mjs-L10-2026-12-07T19-05-25-799Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 11,
+      "weak": true,
+      "first": {
+        "clears": 30,
+        "file": "eval-gateB.mjs-L11-2026-12-07T17-25-30-397Z.json"
+      },
+      "second": {
+        "clears": 30,
+        "file": "eval-gateB.mjs-L11-2026-12-07T18-56-21-259Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 12,
+      "weak": false,
+      "first": {
+        "clears": 30,
+        "file": "eval-gateB.mjs-L12-2026-12-07T19-53-09-883Z.json"
+      },
+      "second": {
+        "clears": 30,
+        "file": "eval-gateB.mjs-L12-2026-12-07T19-56-36-711Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 13,
+      "weak": true,
+      "first": {
+        "clears": 30,
+        "file": "eval-gateB.mjs-L13-2026-12-07T17-23-58-802Z.json"
+      },
+      "second": {
+        "clears": 30,
+        "file": "eval-gateB.mjs-L13-2026-12-07T18-56-29-617Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 14,
+      "weak": false,
+      "first": {
+        "clears": 24,
+        "file": "eval-gateB.mjs-L14-2026-12-07T18-53-36-434Z.json"
+      },
+      "second": {
+        "clears": 24,
+        "file": "eval-gateB.mjs-L14-2026-12-07T19-11-42-093Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 15,
+      "weak": false,
+      "first": {
+        "clears": 29,
+        "file": "eval-gateB.mjs-L15-2026-12-07T18-54-54-130Z.json"
+      },
+      "second": {
+        "clears": 29,
+        "file": "eval-gateB.mjs-L15-2026-12-07T19-15-19-550Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 16,
+      "weak": false,
+      "first": {
+        "clears": 29,
+        "file": "eval-gateB.mjs-L16-2026-12-07T18-57-18-460Z.json"
+      },
+      "second": {
+        "clears": 29,
+        "file": "eval-gateB.mjs-L16-2026-12-07T19-18-17-998Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 17,
+      "weak": true,
+      "first": {
+        "clears": 24,
+        "file": "eval-gateB.mjs-L17-2026-12-07T20-23-36-774Z.json"
+      },
+      "second": {
+        "clears": 25,
+        "file": "eval-gateB.mjs-L17-2026-12-07T20-15-38-506Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 18,
+      "weak": false,
+      "first": {
+        "clears": 27,
+        "file": "eval-gateB.mjs-L18-2026-12-07T18-58-27-406Z.json"
+      },
+      "second": {
+        "clears": 27,
+        "file": "eval-gateB.mjs-L18-2026-12-07T19-20-59-509Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 19,
+      "weak": false,
+      "first": {
+        "clears": 25,
+        "file": "eval-gateB.mjs-L19-2026-12-07T19-00-10-004Z.json"
+      },
+      "second": {
+        "clears": 25,
+        "file": "eval-gateB.mjs-L19-2026-12-07T19-24-05-138Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 20,
+      "weak": false,
+      "first": {
+        "clears": 29,
+        "file": "eval-gateB.mjs-L20-2026-12-07T19-02-56-578Z.json"
+      },
+      "second": {
+        "clears": 26,
+        "file": "eval-gateB.mjs-L20-2026-12-07T19-27-41-564Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 21,
+      "weak": true,
+      "first": {
+        "clears": 29,
+        "file": "eval-gateB.mjs-L21-2026-12-07T17-15-15-205Z.json"
+      },
+      "second": {
+        "clears": 27,
+        "file": "eval-gateB.mjs-L21-2026-12-07T18-43-27-686Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 22,
+      "weak": false,
+      "first": {
+        "clears": 28,
+        "file": "eval-gateB.mjs-L22-2026-12-07T19-02-34-138Z.json"
+      },
+      "second": {
+        "clears": 28,
+        "file": "eval-gateB.mjs-L22-2026-12-07T19-29-28-063Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 23,
+      "weak": false,
+      "first": {
+        "clears": 30,
+        "file": "eval-gateB.mjs-L23-2026-12-07T19-07-14-207Z.json"
+      },
+      "second": {
+        "clears": 28,
+        "file": "eval-gateB.mjs-L23-2026-12-07T19-32-33-080Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 24,
+      "weak": true,
+      "first": {
+        "clears": 29,
+        "file": "eval-gateB.mjs-L24-2026-12-07T17-25-32-214Z.json"
+      },
+      "second": {
+        "clears": 30,
+        "file": "eval-gateB.mjs-L24-2026-12-07T18-55-58-846Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 25,
+      "weak": false,
+      "first": {
+        "clears": 27,
+        "file": "eval-gateB.mjs-L25-2026-12-07T19-07-49-900Z.json"
+      },
+      "second": {
+        "clears": 27,
+        "file": "eval-gateB.mjs-L25-2026-12-07T19-37-19-515Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 26,
+      "weak": false,
+      "first": {
+        "clears": 26,
+        "file": "eval-gateB.mjs-L26-2026-12-07T19-11-11-629Z.json"
+      },
+      "second": {
+        "clears": 29,
+        "file": "eval-gateB.mjs-L26-2026-12-07T19-40-03-643Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 27,
+      "weak": true,
+      "first": {
+        "clears": 29,
+        "file": "eval-gateB.mjs-L27-2026-12-07T17-30-44-240Z.json"
+      },
+      "second": {
+        "clears": 30,
+        "file": "eval-gateB.mjs-L27-2026-12-07T19-06-51-518Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 28,
+      "weak": true,
+      "first": {
+        "clears": 30,
+        "file": "eval-gateB.mjs-L28-2026-12-07T17-11-22-479Z.json"
+      },
+      "second": {
+        "clears": 30,
+        "file": "eval-gateB.mjs-L28-2026-12-07T18-38-48-485Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 29,
+      "weak": false,
+      "first": {
+        "clears": 27,
+        "file": "eval-gateB.mjs-L29-2026-12-07T19-11-33-791Z.json"
+      },
+      "second": {
+        "clears": 25,
+        "file": "eval-gateB.mjs-L29-2026-12-07T19-42-04-570Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 30,
+      "weak": false,
+      "first": {
+        "clears": 28,
+        "file": "eval-gateB.mjs-L30-2026-12-07T19-14-33-216Z.json"
+      },
+      "second": {
+        "clears": 26,
+        "file": "eval-gateB.mjs-L30-2026-12-07T19-44-05-231Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 31,
+      "weak": false,
+      "first": {
+        "clears": 29,
+        "file": "eval-gateB.mjs-L31-2026-12-07T19-17-23-153Z.json"
+      },
+      "second": {
+        "clears": 26,
+        "file": "eval-gateB.mjs-L31-2026-12-07T19-52-25-568Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 32,
+      "weak": true,
+      "first": {
+        "clears": 25,
+        "file": "eval-gateB.mjs-L32-2026-12-07T20-50-27-110Z.json"
+      },
+      "second": {
+        "clears": 25,
+        "file": "eval-gateB.mjs-L32-2026-12-07T20-52-59-326Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 33,
+      "weak": true,
+      "first": {
+        "clears": 30,
+        "file": "eval-gateB.mjs-L33-2026-12-07T17-58-32-897Z.json"
+      },
+      "second": {
+        "clears": 29,
+        "file": "eval-gateB.mjs-L33-2026-12-07T19-30-13-519Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 34,
+      "weak": true,
+      "first": {
+        "clears": 30,
+        "file": "eval-gateB.mjs-L34-2026-12-07T17-22-22-873Z.json"
+      },
+      "second": {
+        "clears": 30,
+        "file": "eval-gateB.mjs-L34-2026-12-07T18-56-46-748Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    },
+    {
+      "level": 35,
+      "weak": false,
+      "first": {
+        "clears": 27,
+        "file": "eval-gateB.mjs-L35-2026-12-07T19-18-16-622Z.json"
+      },
+      "second": {
+        "clears": 26,
+        "file": "eval-gateB.mjs-L35-2026-12-07T19-56-09-614Z.json"
+      },
+      "firstOk": true,
+      "secondOk": true
+    }
+  ]
+}

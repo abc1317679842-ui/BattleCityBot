@@ -1,0 +1,437 @@
+{
+  "bot": "bot/gateA.mjs",
+  "seeds": 30,
+  "firstSeed": 1,
+  "levels": [
+    {
+      "level": 1,
+      "passRate": 1,
+      "clears": 30,
+      "breakdown": {
+        "clear": 30
+      },
+      "meanKills": 20,
+      "meanFrames": 4233
+    },
+    {
+      "level": 2,
+      "passRate": 0.9666666666666667,
+      "clears": 29,
+      "breakdown": {
+        "clear": 29,
+        "lives_exhausted": 1
+      },
+      "meanKills": 19.966666666666665,
+      "meanFrames": 4265
+    },
+    {
+      "level": 3,
+      "passRate": 0.8666666666666667,
+      "clears": 26,
+      "breakdown": {
+        "clear": 26,
+        "base_destroyed": 4
+      },
+      "meanKills": 18.233333333333334,
+      "meanFrames": 4424
+    },
+    {
+      "level": 4,
+      "passRate": 0.9333333333333333,
+      "clears": 28,
+      "breakdown": {
+        "clear": 28,
+        "base_destroyed": 1,
+        "lives_exhausted": 1
+      },
+      "meanKills": 18.966666666666665,
+      "meanFrames": 3956
+    },
+    {
+      "level": 5,
+      "passRate": 0.6,
+      "clears": 18,
+      "breakdown": {
+        "clear": 18,
+        "base_destroyed": 12
+      },
+      "meanKills": 15.1,
+      "meanFrames": 3655
+    },
+    {
+      "level": 6,
+      "passRate": 0.6333333333333333,
+      "clears": 19,
+      "breakdown": {
+        "clear": 19,
+        "base_destroyed": 9,
+        "timeout": 2
+      },
+      "meanKills": 16.5,
+      "meanFrames": 11995
+    },
+    {
+      "level": 7,
+      "passRate": 0.9333333333333333,
+      "clears": 28,
+      "breakdown": {
+        "clear": 28,
+        "base_destroyed": 2
+      },
+      "meanKills": 19.233333333333334,
+      "meanFrames": 3590
+    },
+    {
+      "level": 8,
+      "passRate": 1,
+      "clears": 30,
+      "breakdown": {
+        "clear": 30
+      },
+      "meanKills": 20,
+      "meanFrames": 4798
+    },
+    {
+      "level": 9,
+      "passRate": 1,
+      "clears": 30,
+      "breakdown": {
+        "clear": 30
+      },
+      "meanKills": 20,
+      "meanFrames": 6270
+    },
+    {
+      "level": 10,
+      "passRate": 0.9333333333333333,
+      "clears": 28,
+      "breakdown": {
+        "clear": 28,
+        "base_destroyed": 2
+      },
+      "meanKills": 19.033333333333335,
+      "meanFrames": 3414
+    },
+    {
+      "level": 11,
+      "passRate": 0.1,
+      "clears": 3,
+      "breakdown": {
+        "base_destroyed": 27,
+        "clear": 3
+      },
+      "meanKills": 8.433333333333334,
+      "meanFrames": 1715
+    },
+    {
+      "level": 12,
+      "passRate": 0.8333333333333334,
+      "clears": 25,
+      "breakdown": {
+        "clear": 25,
+        "base_destroyed": 5
+      },
+      "meanKills": 17.966666666666665,
+      "meanFrames": 3617
+    },
+    {
+      "level": 13,
+      "passRate": 0,
+      "clears": 0,
+      "breakdown": {
+        "base_destroyed": 30
+      },
+      "meanKills": 5.533333333333333,
+      "meanFrames": 1417
+    },
+    {
+      "level": 14,
+      "passRate": 0.8,
+      "clears": 24,
+      "breakdown": {
+        "clear": 24,
+        "base_destroyed": 6
+      },
+      "meanKills": 18.9,
+      "meanFrames": 4934
+    },
+    {
+      "level": 15,
+      "passRate": 0.9666666666666667,
+      "clears": 29,
+      "breakdown": {
+        "clear": 29,
+        "lives_exhausted": 1
+      },
+      "meanKills": 19.933333333333334,
+      "meanFrames": 4199
+    },
+    {
+      "level": 16,
+      "passRate": 0.9666666666666667,
+      "clears": 29,
+      "breakdown": {
+        "clear": 29,
+        "base_destroyed": 1
+      },
+      "meanKills": 19.933333333333334,
+      "meanFrames": 4240
+    },
+    {
+      "level": 17,
+      "passRate": 0,
+      "clears": 0,
+      "breakdown": {
+        "lives_exhausted": 26,
+        "base_destroyed": 4
+      },
+      "meanKills": 2.966666666666667,
+      "meanFrames": 2591
+    },
+    {
+      "level": 18,
+      "passRate": 0.9,
+      "clears": 27,
+      "breakdown": {
+        "clear": 27,
+        "base_destroyed": 3
+      },
+      "meanKills": 18.933333333333334,
+      "meanFrames": 4290
+    },
+    {
+      "level": 19,
+      "passRate": 0.8333333333333334,
+      "clears": 25,
+      "breakdown": {
+        "clear": 25,
+        "lives_exhausted": 3,
+        "base_destroyed": 2
+      },
+      "meanKills": 18.2,
+      "meanFrames": 3751
+    },
+    {
+      "level": 20,
+      "passRate": 0.9666666666666667,
+      "clears": 29,
+      "breakdown": {
+        "clear": 29,
+        "base_destroyed": 1
+      },
+      "meanKills": 19.5,
+      "meanFrames": 5187
+    },
+    {
+      "level": 21,
+      "passRate": 0,
+      "clears": 0,
+      "breakdown": {
+        "base_destroyed": 30
+      },
+      "meanKills": 1,
+      "meanFrames": 731
+    },
+    {
+      "level": 22,
+      "passRate": 0.9333333333333333,
+      "clears": 28,
+      "breakdown": {
+        "clear": 28,
+        "base_destroyed": 1,
+        "lives_exhausted": 1
+      },
+      "meanKills": 19.533333333333335,
+      "meanFrames": 3146
+    },
+    {
+      "level": 23,
+      "passRate": 1,
+      "clears": 30,
+      "breakdown": {
+        "clear": 30
+      },
+      "meanKills": 20,
+      "meanFrames": 5416
+    },
+    {
+      "level": 24,
+      "passRate": 0.3,
+      "clears": 9,
+      "breakdown": {
+        "base_destroyed": 12,
+        "lives_exhausted": 7,
+        "timeout": 2,
+        "clear": 9
+      },
+      "meanKills": 12.266666666666667,
+      "meanFrames": 6361
+    },
+    {
+      "level": 25,
+      "passRate": 0.9,
+      "clears": 27,
+      "breakdown": {
+        "base_destroyed": 1,
+        "clear": 27,
+        "lives_exhausted": 2
+      },
+      "meanKills": 19.833333333333332,
+      "meanFrames": 5794
+    },
+    {
+      "level": 26,
+      "passRate": 0.8666666666666667,
+      "clears": 26,
+      "breakdown": {
+        "clear": 26,
+        "lives_exhausted": 2,
+        "base_destroyed": 2
+      },
+      "meanKills": 18,
+      "meanFrames": 4522
+    },
+    {
+      "level": 27,
+      "passRate": 0.5666666666666667,
+      "clears": 17,
+      "breakdown": {
+        "lives_exhausted": 2,
+        "clear": 17,
+        "base_destroyed": 10,
+        "timeout": 1
+      },
+      "meanKills": 15.633333333333333,
+      "meanFrames": 11524
+    },
+    {
+      "level": 28,
+      "passRate": 0.4666666666666667,
+      "clears": 14,
+      "breakdown": {
+        "base_destroyed": 13,
+        "clear": 14,
+        "timeout": 3
+      },
+      "meanKills": 15.733333333333333,
+      "meanFrames": 6256
+    },
+    {
+      "level": 29,
+      "passRate": 0.9,
+      "clears": 27,
+      "breakdown": {
+        "clear": 27,
+        "lives_exhausted": 3
+      },
+      "meanKills": 19.766666666666666,
+      "meanFrames": 4645
+    },
+    {
+      "level": 30,
+      "passRate": 0.9333333333333333,
+      "clears": 28,
+      "breakdown": {
+        "clear": 28,
+        "lives_exhausted": 2
+      },
+      "meanKills": 19.9,
+      "meanFrames": 4196
+    },
+    {
+      "level": 31,
+      "passRate": 0.9666666666666667,
+      "clears": 29,
+      "breakdown": {
+        "clear": 29,
+        "base_destroyed": 1
+      },
+      "meanKills": 19.9,
+      "meanFrames": 7141
+    },
+    {
+      "level": 32,
+      "passRate": 0,
+      "clears": 0,
+      "breakdown": {
+        "base_destroyed": 27,
+        "lives_exhausted": 2,
+        "timeout": 1
+      },
+      "meanKills": 2.1,
+      "meanFrames": 3966
+    },
+    {
+      "level": 33,
+      "passRate": 0.5666666666666667,
+      "clears": 17,
+      "breakdown": {
+        "base_destroyed": 10,
+        "timeout": 2,
+        "clear": 17,
+        "lives_exhausted": 1
+      },
+      "meanKills": 17.666666666666668,
+      "meanFrames": 12135
+    },
+    {
+      "level": 34,
+      "passRate": 0.3333333333333333,
+      "clears": 10,
+      "breakdown": {
+        "clear": 10,
+        "base_destroyed": 20
+      },
+      "meanKills": 14.233333333333333,
+      "meanFrames": 1608
+    },
+    {
+      "level": 35,
+      "passRate": 0.9,
+      "clears": 27,
+      "breakdown": {
+        "clear": 27,
+        "lives_exhausted": 3
+      },
+      "meanKills": 19.5,
+      "meanFrames": 5178
+    }
+  ],
+  "pass80Count": 23,
+  "totalLevels": 35,
+  "wallSec": 399,
+  "workers": 4,
+  "reusedLevels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29,
+    30,
+    32,
+    34
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "summary": {
+    "bot": "gateB.mjs",
+    "level": 13,
+    "seeds": 5,
+    "firstSeed": 1,
+    "repeat": 2,
+    "maxFrames": 30000,
+    "clears": 5,
+    "passRate": 1,
+    "breakdown": {
+      "clear": 5
+    },
+    "meanFrames": 13570,
+    "meanKills": 20,
+    "wallMs": 53190,
+    "fps": 1276
+  },
+  "results": [
+    {
+      "seed": 1,
+      "level": 13,
+      "outcome": "clear",
+      "clear": true,
+      "frames": 17414,
+      "decisions": 8707,
+      "score": 5600,
+      "lives": 2,
+      "kills": 20,
+      "eagleAlive": true,
+      "enemiesLeft": 0
+    },
+    {
+      "seed": 2,
+      "level": 13,
+      "outcome": "clear",
+      "clear": true,
+      "frames": 21222,
+      "decisions": 10611,
+      "score": 5600,
+      "lives": 2,
+      "kills": 20,
+      "eagleAlive": true,
+      "enemiesLeft": 0
+    },
+    {
+      "seed": 3,
+      "level": 13,
+      "outcome": "clear",
+      "clear": true,
+      "frames": 11386,
+      "decisions": 5693,
+      "score": 5600,
+      "lives": 2,
+      "kills": 20,
+      "eagleAlive": true,
+      "enemiesLeft": 0
+    },
+    {
+      "seed": 4,
+      "level": 13,
+      "outcome": "clear",
+      "clear": true,
+      "frames": 8874,
+      "decisions": 4437,
+      "score": 5600,
+      "lives": 2,
+      "kills": 20,
+      "eagleAlive": true,
+      "enemiesLeft": 0
+    },
+    {
+      "seed": 5,
+      "level": 13,
+      "outcome": "clear",
+      "clear": true,
+      "frames": 8954,
+      "decisions": 4477,
+      "score": 5600,
+      "lives": 1,
+      "kills": 20,
+      "eagleAlive": true,
+      "enemiesLeft": 0
+    }
+  ]
+}

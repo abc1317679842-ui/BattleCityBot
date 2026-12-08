@@ -1,0 +1,34 @@
+{
+  "summary": {
+    "bot": "gateB.mjs",
+    "level": 17,
+    "seeds": 1,
+    "firstSeed": 5,
+    "repeat": 2,
+    "maxFrames": 30000,
+    "clears": 1,
+    "passRate": 1,
+    "breakdown": {
+      "clear": 1
+    },
+    "meanFrames": 5160,
+    "meanKills": 20,
+    "wallMs": 12976,
+    "fps": 398
+  },
+  "results": [
+    {
+      "seed": 5,
+      "level": 17,
+      "outcome": "clear",
+      "clear": true,
+      "frames": 5160,
+      "decisions": 2580,
+      "score": 4400,
+      "lives": 0,
+      "kills": 20,
+      "eagleAlive": true,
+      "enemiesLeft": 0
+    }
+  ]
+}

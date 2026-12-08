@@ -1,0 +1,289 @@
+{
+  "bot": "gateB.mjs",
+  "seeds": 30,
+  "firstSeed": 101,
+  "levels": [
+    {
+      "level": 1,
+      "passRate": 1,
+      "clears": 30,
+      "breakdown": {
+        "clear": 30
+      },
+      "meanFrames": 4264,
+      "meanKills": 20,
+      "file": "D:\\BattleCityBot\\eval\\runs\\eval-gateB.mjs-L1-2026-12-07T18-34-56-918Z.json"
+    },
+    {
+      "level": 2,
+      "passRate": 0.9666666666666667,
+      "clears": 29,
+      "breakdown": {
+        "clear": 29,
+        "lives_exhausted": 1
+      },
+      "meanFrames": 4362,
+      "meanKills": 19.766666666666666,
+      "file": "D:\\BattleCityBot\\eval\\runs\\eval-gateB.mjs-L2-2026-12-07T18-39-16-823Z.json"
+    },
+    {
+      "level": 3,
+      "passRate": 0.9,
+      "clears": 27,
+      "breakdown": {
+        "clear": 27,
+        "base_destroyed": 3
+      },
+      "meanFrames": 4801,
+      "meanKills": 19,
+      "file": "D:\\BattleCityBot\\eval\\runs\\eval-gateB.mjs-L3-2026-12-07T18-44-19-729Z.json"
+    },
+    {
+      "level": 4,
+      "passRate": 0.9666666666666667,
+      "clears": 29,
+      "breakdown": {
+        "clear": 29,
+        "base_destroyed": 1
+      },
+      "meanFrames": 4980,
+      "meanKills": 19.966666666666665,
+      "file": "D:\\BattleCityBot\\eval\\runs\\eval-gateB.mjs-L4-2026-12-07T18-48-58-678Z.json"
+    },
+    {
+      "level": 7,
+      "passRate": 0.8333333333333334,
+      "clears": 25,
+      "breakdown": {
+        "clear": 25,
+        "base_destroyed": 5
+      },
+      "meanFrames": 3246,
+      "meanKills": 17.6,
+      "file": "D:\\BattleCityBot\\eval\\runs\\eval-gateB.mjs-L7-2026-12-07T18-51-38-914Z.json"
+    },
+    {
+      "level": 8,
+      "passRate": 0.9333333333333333,
+      "clears": 28,
+      "breakdown": {
+        "clear": 28,
+        "base_destroyed": 2
+      },
+      "meanFrames": 5149,
+      "meanKills": 19.133333333333333,
+      "file": "D:\\BattleCityBot\\eval\\runs\\eval-gateB.mjs-L8-2026-12-07T18-56-23-192Z.json"
+    },
+    {
+      "level": 9,
+      "passRate": 0.9333333333333333,
+      "clears": 28,
+      "breakdown": {
+        "clear": 28,
+        "base_destroyed": 1,
+        "timeout": 1
+      },
+      "meanFrames": 8104,
+      "meanKills": 19.733333333333334,
+      "file": "D:\\BattleCityBot\\eval\\runs\\eval-gateB.mjs-L9-2026-12-07T19-02-58-151Z.json"
+    },
+    {
+      "level": 10,
+      "passRate": 0.9333333333333333,
+      "clears": 28,
+      "breakdown": {
+        "clear": 28,
+        "base_destroyed": 2
+      },
+      "meanFrames": 3350,
+      "meanKills": 19.266666666666666,
+      "file": "D:\\BattleCityBot\\eval\\runs\\eval-gateB.mjs-L10-2026-12-07T19-05-25-799Z.json"
+    },
+    {
+      "level": 12,
+      "passRate": 0.6666666666666666,
+      "clears": 20,
+      "breakdown": {
+        "clear": 20,
+        "base_destroyed": 10
+      },
+      "meanFrames": 3726,
+      "meanKills": 16.166666666666668,
+      "file": "D:\\BattleCityBot\\eval\\runs\\eval-gateB.mjs-L12-2026-12-07T19-08-25-201Z.json"
+    },
+    {
+      "level": 14,
+      "passRate": 0.8,
+      "clears": 24,
+      "breakdown": {
+        "base_destroyed": 6,
+        "clear": 24
+      },
+      "meanFrames": 4036,
+      "meanKills": 17.4,
+      "file": "D:\\BattleCityBot\\eval\\runs\\eval-gateB.mjs-L14-2026-12-07T19-11-42-093Z.json"
+    },
+    {
+      "level": 15,
+      "passRate": 0.9666666666666667,
+      "clears": 29,
+      "breakdown": {
+        "clear": 29,
+        "lives_exhausted": 1
+      },
+      "meanFrames": 4627,
+      "meanKills": 19.833333333333332,
+      "file": "D:\\BattleCityBot\\eval\\runs\\eval-gateB.mjs-L15-2026-12-07T19-15-19-550Z.json"
+    },
+    {
+      "level": 16,
+      "passRate": 0.9666666666666667,
+      "clears": 29,
+      "breakdown": {
+        "clear": 29,
+        "base_destroyed": 1
+      },
+      "meanFrames": 4818,
+      "meanKills": 19.533333333333335,
+      "file": "D:\\BattleCityBot\\eval\\runs\\eval-gateB.mjs-L16-2026-12-07T19-18-17-998Z.json"
+    },
+    {
+      "level": 18,
+      "passRate": 0.9,
+      "clears": 27,
+      "breakdown": {
+        "base_destroyed": 3,
+        "clear": 27
+      },
+      "meanFrames": 4763,
+      "meanKills": 18.7,
+      "file": "D:\\BattleCityBot\\eval\\runs\\eval-gateB.mjs-L18-2026-12-07T19-20-59-509Z.json"
+    },
+    {
+      "level": 19,
+      "passRate": 0.8333333333333334,
+      "clears": 25,
+      "breakdown": {
+        "clear": 25,
+        "lives_exhausted": 5
+      },
+      "meanFrames": 4236,
+      "meanKills": 18.466666666666665,
+      "file": "D:\\BattleCityBot\\eval\\runs\\eval-gateB.mjs-L19-2026-12-07T19-24-05-138Z.json"
+    },
+    {
+      "level": 20,
+      "passRate": 0.8666666666666667,
+      "clears": 26,
+      "breakdown": {
+        "clear": 26,
+        "base_destroyed": 4
+      },
+      "meanFrames": 4883,
+      "meanKills": 18.8,
+      "file": "D:\\BattleCityBot\\eval\\runs\\eval-gateB.mjs-L20-2026-12-07T19-27-41-564Z.json"
+    },
+    {
+      "level": 22,
+      "passRate": 0.9333333333333333,
+      "clears": 28,
+      "breakdown": {
+        "clear": 28,
+        "base_destroyed": 2
+      },
+      "meanFrames": 3585,
+      "meanKills": 19,
+      "file": "D:\\BattleCityBot\\eval\\runs\\eval-gateB.mjs-L22-2026-12-07T19-29-28-063Z.json"
+    },
+    {
+      "level": 23,
+      "passRate": 0.9333333333333333,
+      "clears": 28,
+      "breakdown": {
+        "clear": 28,
+        "base_destroyed": 2
+      },
+      "meanFrames": 5054,
+      "meanKills": 19.466666666666665,
+      "file": "D:\\BattleCityBot\\eval\\runs\\eval-gateB.mjs-L23-2026-12-07T19-32-33-080Z.json"
+    },
+    {
+      "level": 25,
+      "passRate": 0.9,
+      "clears": 27,
+      "breakdown": {
+        "clear": 27,
+        "base_destroyed": 1,
+        "lives_exhausted": 2
+      },
+      "meanFrames": 6373,
+      "meanKills": 19.6,
+      "file": "D:\\BattleCityBot\\eval\\runs\\eval-gateB.mjs-L25-2026-12-07T19-37-19-515Z.json"
+    },
+    {
+      "level": 26,
+      "passRate": 0.9666666666666667,
+      "clears": 29,
+      "breakdown": {
+        "clear": 29,
+        "base_destroyed": 1
+      },
+      "meanFrames": 4838,
+      "meanKills": 19.333333333333332,
+      "file": "D:\\BattleCityBot\\eval\\runs\\eval-gateB.mjs-L26-2026-12-07T19-40-03-643Z.json"
+    },
+    {
+      "level": 29,
+      "passRate": 0.8333333333333334,
+      "clears": 25,
+      "breakdown": {
+        "clear": 25,
+        "lives_exhausted": 4,
+        "base_destroyed": 1
+      },
+      "meanFrames": 3524,
+      "meanKills": 19.466666666666665,
+      "file": "D:\\BattleCityBot\\eval\\runs\\eval-gateB.mjs-L29-2026-12-07T19-42-04-570Z.json"
+    },
+    {
+      "level": 30,
+      "passRate": 0.8666666666666667,
+      "clears": 26,
+      "breakdown": {
+        "clear": 26,
+        "lives_exhausted": 3,
+        "base_destroyed": 1
+      },
+      "meanFrames": 3545,
+      "meanKills": 19.5,
+      "file": "D:\\BattleCityBot\\eval\\runs\\eval-gateB.mjs-L30-2026-12-07T19-44-05-231Z.json"
+    },
+    {
+      "level": 31,
+      "passRate": 0.8666666666666667,
+      "clears": 26,
+      "breakdown": {
+        "clear": 26,
+        "lives_exhausted": 1,
+        "timeout": 3
+      },
+      "meanFrames": 11040,
+      "meanKills": 19.8,
+      "file": "D:\\BattleCityBot\\eval\\runs\\eval-gateB.mjs-L31-2026-12-07T19-52-25-568Z.json"
+    },
+    {
+      "level": 35,
+      "passRate": 0.8666666666666667,
+      "clears": 26,
+      "breakdown": {
+        "clear": 26,
+        "lives_exhausted": 4
+      },
+      "meanFrames": 4434,
+      "meanKills": 19.466666666666665,
+      "file": "D:\\BattleCityBot\\eval\\runs\\eval-gateB.mjs-L35-2026-12-07T19-56-09-614Z.json"
+    }
+  ],
+  "pass80Count": 22,
+  "totalLevels": 23
+}

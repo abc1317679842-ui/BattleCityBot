@@ -1,0 +1,197 @@
+{
+  "tank_p_left": {
+    "h": 384,
+    "w": 384,
+    "file": "assets/tank_p_left.png"
+  },
+  "shield1": {
+    "h": 886,
+    "file": "assets/shield1.png",
+    "w": 887
+  },
+  "tank_epower_down": {
+    "h": 384,
+    "w": 384,
+    "file": "assets/tank_epower_down.png"
+  },
+  "tank_earmor_down": {
+    "h": 384,
+    "w": 384,
+    "file": "assets/tank_earmor_down.png"
+  },
+  "water_f2": {
+    "w": 543,
+    "file": "assets/water_f2.png",
+    "h": 543
+  },
+  "ice": {
+    "h": 627,
+    "w": 627,
+    "file": "assets/ice.png"
+  },
+  "tank_p_up_f2": {
+    "w": 543,
+    "file": "assets/tank_p_up_f2.png",
+    "h": 543
+  },
+  "tank_p_right_f2": {
+    "w": 543,
+    "file": "assets/tank_p_right_f2.png",
+    "h": 543
+  },
+  "tree": {
+    "h": 627,
+    "w": 627,
+    "file": "assets/tree.png"
+  },
+  "tank_e_left": {
+    "h": 384,
+    "w": 384,
+    "file": "assets/tank_e_left.png"
+  },
+  "spawn3": {
+    "w": 768,
+    "file": "assets/spawn3.png",
+    "h": 768
+  },
+  "pu_star": {
+    "h": 627,
+    "w": 627,
+    "file": "assets/pu_star.png"
+  },
+  "bullet": {
+    "h": 627,
+    "w": 627,
+    "file": "assets/bullet.png"
+  },
+  "pu_shield": {
+    "h": 627,
+    "w": 627,
+    "file": "assets/pu_shield.png"
+  },
+  "water": {
+    "h": 627,
+    "w": 627,
+    "file": "assets/water.png"
+  },
+  "pu_tank": {
+    "h": 627,
+    "w": 627,
+    "file": "assets/pu_tank.png"
+  },
+  "steel": {
+    "h": 627,
+    "w": 627,
+    "file": "assets/steel.png"
+  },
+  "pu_clock": {
+    "h": 627,
+    "w": 627,
+    "file": "assets/pu_clock.png"
+  },
+  "tank_e_right": {
+    "h": 384,
+    "w": 384,
+    "file": "assets/tank_e_right.png"
+  },
+  "tank_e_down_f2": {
+    "w": 543,
+    "file": "assets/tank_e_down_f2.png",
+    "h": 543
+  },
+  "tank_p_right": {
+    "h": 384,
+    "w": 384,
+    "file": "assets/tank_p_right.png"
+  },
+  "tank_e_down": {
+    "h": 384,
+    "w": 384,
+    "file": "assets/tank_e_down.png"
+  },
+  "expl3": {
+    "w": 543,
+    "file": "assets/expl3.png",
+    "h": 543
+  },
+  "tank_e_up": {
+    "h": 384,
+    "w": 384,
+    "file": "assets/tank_e_up.png"
+  },
+  "tank_p_up": {
+    "h": 384,
+    "w": 384,
+    "file": "assets/tank_p_up.png"
+  },
+  "eagle": {
+    "h": 384,
+    "w": 384,
+    "file": "assets/eagle.png"
+  },
+  "spawn4": {
+    "w": 768,
+    "file": "assets/spawn4.png",
+    "h": 768
+  },
+  "eagle_dead": {
+    "h": 886,
+    "file": "assets/eagle_dead.png",
+    "w": 887
+  },
+  "expl2": {
+    "w": 543,
+    "file": "assets/expl2.png",
+    "h": 543
+  },
+  "tank_efast_down": {
+    "h": 384,
+    "w": 384,
+    "file": "assets/tank_efast_down.png"
+  },
+  "tank_p_down": {
+    "h": 384,
+    "w": 384,
+    "file": "assets/tank_p_down.png"
+  },
+  "pu_grenade": {
+    "h": 627,
+    "w": 627,
+    "file": "assets/pu_grenade.png"
+  },
+  "shield2": {
+    "h": 886,
+    "file": "assets/shield2.png",
+    "w": 887
+  },
+  "pu_pick": {
+    "h": 627,
+    "w": 627,
+    "file": "assets/pu_pick.png"
+  },
+  "spawn1": {
+    "w": 768,
+    "file": "assets/spawn1.png",
+    "h": 768
+  },
+  "spawn2": {
+    "w": 768,
+    "file": "assets/spawn2.png",
+    "h": 768
+  },
+  "tank_e_right_f2": {
+    "w": 543,
+    "file": "assets/tank_e_right_f2.png",
+    "h": 543
+  },
+  "expl1": {
+    "w": 543,
+    "file": "assets/expl1.png",
+    "h": 543
+  },
+  "brick": {
+    "h": 627,
+    "w": 627,
+    "file": "assets/brick.png"
+  }
+}

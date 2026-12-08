@@ -1,0 +1,60 @@
+{
+  "summary": {
+    "bot": "gateB.mjs",
+    "level": 28,
+    "seeds": 3,
+    "firstSeed": 1,
+    "repeat": 2,
+    "maxFrames": 30000,
+    "clears": 3,
+    "passRate": 1,
+    "breakdown": {
+      "clear": 3
+    },
+    "meanFrames": 2070,
+    "meanKills": 20,
+    "wallMs": 54237,
+    "fps": 114
+  },
+  "results": [
+    {
+      "seed": 1,
+      "level": 28,
+      "outcome": "clear",
+      "clear": true,
+      "frames": 1994,
+      "decisions": 997,
+      "score": 2900,
+      "lives": 2,
+      "kills": 20,
+      "eagleAlive": true,
+      "enemiesLeft": 0
+    },
+    {
+      "seed": 2,
+      "level": 28,
+      "outcome": "clear",
+      "clear": true,
+      "frames": 2340,
+      "decisions": 1170,
+      "score": 2900,
+      "lives": 2,
+      "kills": 20,
+      "eagleAlive": true,
+      "enemiesLeft": 0
+    },
+    {
+      "seed": 3,
+      "level": 28,
+      "outcome": "clear",
+      "clear": true,
+      "frames": 1876,
+      "decisions": 938,
+      "score": 2900,
+      "lives": 2,
+      "kills": 20,
+      "eagleAlive": true,
+      "enemiesLeft": 0
+    }
+  ]
+}

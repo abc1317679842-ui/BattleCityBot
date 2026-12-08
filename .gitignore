@@ -1,0 +1,24 @@
+# 便携包走 GitHub Release，不进仓库（220 MB，Linux 包 94.7 MB 逼近单文件 100 MB 硬限制）
+dist/*.zip
+
+# 内部文档（发布清单、许可决策留痕），不对外公开
+docs/internal/
+
+# 开发期图集：代码零引用（运行时只用 chr_all.png），文件保留在本机不进仓库
+frontend/assets/sheet_*.png
+
+# 依赖与日志
+node_modules/
+*.log
+
+# 环境变量与密钥（保留示例文件）
+.env
+.env.*
+!.env.example
+
+# 评测诊断日志（保留 eval/runs/*.json 作为可查证据）
+eval/runs/*.jsonl
+
+# 系统垃圾
+.DS_Store
+Thumbs.db

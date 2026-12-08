@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TANK BATTLE · FC 经典网页版 · AI 实时通关</title>
+<link rel="icon" href="assets/tank_p_up.png">
+<link rel="stylesheet" href="shell.css?v=20261209f">
+</head>
+<body>
+
+<!-- ═══════════ 顶栏：品牌 / 战役 / 35 关时间轴 / 设置 ═══════════ -->
+<header class="top">
+  <div class="brand">
+    <div class="brandLogoBox"><img id="brandLogo" alt="" src="assets/tank_p_up.png"></div>
+    <div class="brandText">
+      <h1>TANK BATTLE</h1>
+      <p>FC CLASSIC WEB EDITION</p>
+    </div>
+  </div>
+
+  <div class="camp">
+    <span class="campLab">战役</span>
+    <b class="campNum">35</b>
+    <span class="campUnit">关</span>
+    <span class="campSub" id="campSub">第 — 关 · 种子 —</span>
+  </div>
+
+  <div class="tlWrap"><div class="tl" id="tl" title="点击关卡号直接开始该关（沿用当前种子）"></div></div>
+
+  <div class="topRight">
+    <div class="ctlBar">
+      <button id="btnStart" class="primary" title="按设置里的关卡/种子开始">开始</button>
+      <button id="btnPause" class="ghost" title="空格快捷键">暂停</button>
+      <button id="btnRestart" class="ghost" title="R 快捷键">重开本关</button>
+      <button id="gear" class="ghost">设置</button>
+    </div>
+    <div class="volBox" title="主音量：滑块拉到 0 即静音">
+      <span class="volLab">音量</span>
+      <input id="topVol" class="slider" type="range" min="0" max="100" value="70" aria-label="主音量">
+      <b id="topVolVal">70</b>
+      <button id="btnMute" class="ghost small" aria-pressed="false">静音</button>
+    </div>
+  </div>
+</header>
+
+<main class="layout" id="layout">
+
+ <div class="stgCol">
+  <!-- ═══════════ 左：战场（唯一焦点） ═══════════ -->
+  <section class="stage" id="stage">
+    <div class="frame">
+      <div class="screen" id="screen">
+        <canvas id="game"></canvas>
+        <canvas id="overlay"></canvas>
+        <div class="alarmFrame" id="alarmFrame"></div>
+        <!-- 场内底部居中：告急胶囊 -->
+        <div class="stageFoot">
+          <div class="alarmCapsule" id="alarmBanner" hidden>
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path fill-rule="evenodd" d="M8 1.6l7 12.2H1zM7.2 6v4h1.6V6zm0 5.2v1.6h1.6v-1.6z"/></svg>
+            <b>基地告急</b><span id="alarmText"></span>
+          </div>
+        </div>
+        <!-- 选型期遮罩（慢关不黑屏）：进度 + 候选清单 -->
+        <div class="selMask" id="selMask" hidden>
+          <div class="selBox">
+            <div class="selHead">
+              <b>策略选型中</b>
+              <span id="selStage">第 1 关</span>
+            </div>
+            <div class="selBar"><i id="selBar"></i></div>
+            <div class="selNow">
+              <span class="k" id="selNowLb">正在评估</span>
+              <b id="selNowName">—</b>
+              <span class="n" id="selNowIdx">0/0</span>
+            </div>
+            <div class="selTick" id="selTick"></div>
+            <ul class="selList" id="selList"></ul>
+            <div class="selFoot">
+              <span id="selElapsed">已等 0.0s</span>
+              <span id="selBest" class="best"></span>
+            </div>
+            <div class="selTip" id="selTip">
+              <div id="selTip1">候选＝同一关的多套策略参数，逐个从开局完整模拟 · 任一套通关就停（第一个通关的通常即最优）· 没通关的跑到 3 万帧上限（约 8 分 20 秒游戏时间）后计时</div>
+              <div id="selTip2">前瞻＝往前模拟多少帧再决策 · 宏观＝按整条路线规划 · 道具优先 / 锚分＝评分时更看重道具或守点位置</div>
+            </div>
+          </div>
+        </div>
+        <!-- 标题 / 待机态（原版首屏观感）：未开局时盖在战场上 -->
+        <div class="titleCard" id="titleCard">
+          <div class="demoBadge" id="demoBadge">演示中 · 第 1 关</div>
+          <div class="titleArt">
+            <div class="titleLogo">BATTLE<b>CITY</b></div>
+            <div class="titleSub">FC CLASSIC WEB EDITION</div>
+          </div>
+          <div class="titleMenu">
+            <button id="menuStart" class="primary">开始 · 第 1 关</button>
+            <p class="titleHint" id="titleHint">背景是自动演示（随机挑关、跳过弱关、随机种子）；点开始进入你的战局，关卡与种子在设置里改</p>
+          </div>
+        </div>
+        <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- 图例（紧贴战场下方，字段说明与口径） -->
+  <div class="card legendStrip c12" data-card="legend">
+    <div class="legendRow">
+      <span class="lgTitle2">图例</span>
+      <ul class="lgFlat" id="lgAll"></ul>
+    </div>
+  </div>
+ </div>
+
+  <!-- ═══════════ 右：数据面板 ═══════════ -->
+  <aside class="side" id="side">
+
+    <!-- 战况 -->
+    <div class="card battle c12" data-card="battle">
+      <h3><svg class="hIco" viewBox="0 0 16 16"><path d="M2 12h3v2H2zM11 12h3v2h-3zM4 11h8v1H4zM5 5h6v6H5zM7 1h2v5h-2z"/></svg>战况
+        <em class="meta"><span id="bLink">SSE</span> · <span id="bRun">待命</span> · <span id="bOut">—</span></em>
+        <em class="lv">关卡 <b id="battleMeta">— / 35</b></em>
+      </h3>
+      <div class="stats">
+        <div class="stat">
+          <div class="sLabel">命数</div>
+          <div class="sNum gold" id="vLives">—</div>
+          <div class="sSub"><span class="icoRow" id="icoLives"></span>备用 <b id="vLivesSpare">—</b></div>
+        </div>
+        <div class="stat">
+          <div class="sLabel">击杀</div>
+          <div class="sNum green" id="vKills">0</div>
+          <div class="sSub"><span class="icoRow" id="icoKills"></span>在场 <b id="vActive">—</b></div>
+        </div>
+        <div class="stat">
+          <div class="sLabel">死亡</div>
+          <div class="sNum red" id="vDeaths">0</div>
+          <div class="sSub">次数</div>
+        </div>
+        <div class="stat">
+          <div class="sLabel">剩余敌坦</div>
+          <div class="sNum amber" id="vLeft">—</div>
+          <div class="sSub">未出场+在场</div>
+        </div>
+        <div class="stat">
+          <div class="sLabel">得分</div>
+          <div class="sNum amber" id="vScore">0</div>
+          <div class="sSub">当前</div>
+        </div>
+        <div class="stat">
+          <div class="sLabel">用时</div>
+          <div class="sNum cyan" id="vSec">0.0</div>
+          <div class="sSub">本次</div>
+        </div>
+      </div>
+
+      <div class="miniRow">
+        <span class="kv"><i>自机火力</i><b id="cStar">—</b></span>
+        <span class="kv"><i>场上道具</i><b id="cPu">—</b></span>
+      </div>
+
+      <div class="klStrip">
+        <span class="kl" style="--c:#4ade80" title="基础型号，移动与弹速都是标准值"><i>普通型</i><b id="kN0">0</b></span>
+        <span class="kl" style="--c:#58a6ff" title="移动速度约为普通的 2 倍"><i>快速型</i><b id="kN1">0</b></span>
+        <span class="kl" style="--c:#fbbf24" title="子弹飞行速度约为普通的 2 倍"><i>火力型</i><b id="kN2">0</b></span>
+        <span class="kl" style="--c:#bc8cff" title="需连续命中 4 发才击毁"><i>装甲型</i><b id="kN3">0</b></span>
+        <span class="klTot">击杀分型合计 <b id="kTot">0</b></span>
+      </div>
+
+      <div class="progLine"><span>战役进度</span><span><b id="pDone">0</b> / 35 · <b id="pPct">0%</b> · 已通关 <b id="sDone">0</b> 关</span></div>
+      <div class="seg" id="progSeg" hidden></div>
+      <div class="progFoot" hidden><span id="progFootText"></span></div>
+    </div>
+
+    <!-- AI 本帧决策（整栏宽）：左=方向盘 中=耗时预算 右=决策来源+意向+方向流 -->
+    <div class="card c12" data-card="inspector">
+      <h3><svg class="hIco" viewBox="0 0 16 16"><path d="M8 1a4 4 0 100 8 4 4 0 000-8zM7 15h2v-4H7z"/></svg>AI 本帧决策<em>方向 / 开火 / 耗时 / 决策来源</em></h3>
+      <div class="decGrid">
+        <div class="decA">
+          <div class="pad">
+            <div id="padU" class="u">上</div><div id="padL" class="l">左</div><div id="padS" class="s">停</div>
+            <div id="padR" class="r">右</div><div id="padD" class="d">下</div>
+          </div>
+          <div class="decOut">
+            <div class="lamp" id="lampDir">移动<b id="aDir">—</b></div>
+            <div class="lamp fire" id="lampFire">开火<b id="aFire">否</b></div>
+            <div class="lamp" id="lampCan">弹道空闲<b id="aCan">—</b></div>
+          </div>
+        </div>
+        <div class="decB">
+          <div class="big"><span id="aMs">—</span><small>ms / 单帧决策</small></div>
+          <div class="meter"><i id="aMsBar"></i></div>
+          <div class="kv"><span>占 60fps 预算（16.7ms）</span><b id="aPct">—</b></div>
+          <div class="kv"><span>实时倍速</span><b id="aHead">—</b></div>
+          <div class="kv"><span>本关平均决策</span><b id="aAvg">—</b></div>
+          <div class="decFlow tight">
+            <canvas id="decMs" class="cv decms"></canvas>
+            <span class="flowLab">最近 60 次决策耗时 · 绿≤16.7ms 黄≤25 红&gt;25</span>
+          </div>
+        </div>
+        <div class="decC">
+          <div class="kv"><span>决策来源</span><b id="aBranch">—</b></div>
+          <div class="kv"><span>AI 意向</span><b id="aWhy">—</b></div>
+          <div class="kv"><span>意向目标</span><b id="aTgt">—</b></div>
+          <div class="decFlow">
+            <canvas id="dirFlow" class="cv dirflow"></canvas>
+            <span class="flowLab">移动指令流 · 最近 16 格（每格 4 帧 ≈ 1 秒，格顶红条=该格内开过火）</span>
+            <span class="flowLab flowKey">
+              <i class="lg" style="--c:#60a5fa">▲上</i><i class="lg" style="--c:#f0a04b">◀左</i><i class="lg" style="--c:#4ade80">▼下</i><i class="lg" style="--c:#c084fc">▶右</i><i class="lg" style="--c:#7c8798">▬停</i><i class="lg" style="--c:#f87171">▁红条=开火</i>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- 时间回看（与敌情明细同行，c6） -->
+    <div class="card c6" data-card="replay">
+      <h3><svg class="hIco" viewBox="0 0 16 16"><path d="M8 2a6 6 0 106 6h-2a4 4 0 11-4-4v2l-3-3 3-3v2z"/></svg>时间回看<em id="rpMeta">实时</em></h3>
+      <div class="rpTrack" id="rpTrack">
+        <div class="rpRail"><i class="rpFill" id="rpFill"></i><i class="rpHead" id="rpHead"></i><span id="rpMarks"></span></div>
+        <div class="rpTicks"><span>−8s</span><span>−6s</span><span>−4s</span><span>−2s</span><span>now</span></div>
+      </div>
+      <div class="rpRow">
+        <input type="range" id="rpSlider" class="slider" min="0" max="100" value="100">
+        <button id="rpLive" class="ghost small">回到实时</button>
+      </div>
+      <div class="rpBtns">
+        <button class="ghost small" data-rp="kill">最近击毁</button>
+        <button class="ghost small" data-rp="hit">最近受击</button>
+        <button class="ghost small" data-rp="pick">最近拾取</button>
+        <button class="ghost small" data-rp="step-">‹ 上一帧</button>
+        <button class="ghost small" data-rp="step+">下一帧 ›</button>
+      </div>
+      <div class="rpInfo">
+        <div><span>回看帧</span><b id="rpFrame">—</b></div>
+        <div><span>距实时</span><b id="rpAgo">0.0 s</b></div>
+        <div><span>命数 / 击杀</span><b id="rpLK">—</b></div>
+        <div><span>剩余敌坦</span><b id="rpRest">—</b></div>
+      </div>
+      <div class="rpJump">
+        <div class="rpJumpHead"><span>本次战局记录 · 点关回退</span><em id="rpJumpNow">第 1 关</em></div>
+        <div class="rpRec" id="rpRec"></div>
+      </div>
+    </div>
+
+    <!-- 道具拾取：已并入战场下方图例条，右栏不再单列 -->
+
+    <!-- 时间回看 / 下一关：下方次级信息 -->
+
+    <!-- 敌情明细：同屏最多 4 台（ROM $C3xx 限制），固定 4 个槽位，不随敌坦增减改高度 -->
+    <div class="card c6" data-card="enemy">
+      <h3><svg class="hIco" viewBox="0 0 16 16"><path d="M8 1a3 3 0 100 6 3 3 0 000-6zM2 15c0-3 3-4 6-4s6 1 6 4z"/></svg>敌情明细<em>同屏最多 4 台 · 空位留行不塌</em></h3>
+      <div class="erow head"><span></span><span>型号 · 特征</span><b>距自机</b><b>距基地</b></div>
+      <div class="erow" id="e0"><i></i><span>空位</span><b>—</b><b>—</b></div>
+      <div class="erow" id="e1"><i></i><span>空位</span><b>—</b><b>—</b></div>
+      <div class="erow" id="e2"><i></i><span>空位</span><b>—</b><b>—</b></div>
+      <div class="erow" id="e3"><i></i><span>空位</span><b>—</b><b>—</b></div>
+
+      <div class="distRow">
+        <span class="kv"><i>最近敌距</i><b id="rEnemy">—</b></span>
+        <span class="kv"><i>敌弹 ETA</i><b id="rEta">—</b></span>
+        <span class="kv"><i>自机 → 基地</i><b id="rEagle">—</b></span>
+        <span class="kv"><i>敌坦 → 基地</i><b id="rEagleE">—</b></span>
+      </div>
+    </div>
+
+    <!-- 得分曲线（下方次级信息） -->
+
+    <!-- 事件流 -->
+    <div class="card c12" data-card="log">
+      <h3><svg class="hIco" viewBox="0 0 16 16"><path d="M2 3h12v2H2zM2 8h12v2H2zM2 13h8v2H2z"/></svg>事件流<em>带帧号</em></h3>
+      <div class="log" id="log"></div>
+    </div>
+
+    <!-- 时间回看 / 下一关：已上移到雷达同行，避免右栏过长 -->
+
+    <!-- 得分曲线 -->
+    <div class="card c12" data-card="score">
+      <h3><svg class="hIco" viewBox="0 0 16 16"><path d="M2 13h12v1H2zM2 10l4-4 3 3 5-6v8H2z"/></svg>得分曲线<em>本关 · 实时</em></h3>
+      <canvas id="scoreChart" class="cv chart"></canvas>
+    </div>
+
+    <!-- 战役记录 -->
+    <div class="card c12" data-card="campaign">
+      <h3><svg class="hIco" viewBox="0 0 16 16"><path d="M2 2h12v12H2zM4 6h8v1H4zM4 9h8v1H4zM4 12h5v1H4z"/></svg>战役记录<em>上限 35 条</em></h3>
+      <div class="campWrap">
+        <table class="camp">
+          <thead><tr><th>#</th><th>关</th><th>种子</th><th>结果</th><th>用时</th><th>击杀</th><th>死亡</th><th>得分</th></tr></thead>
+          <tbody id="campBody"><tr class="empty"><td colspan="8">暂无记录</td></tr></tbody>
+        </table>
+      </div>
+      <div class="campFoot">
+        <span class="kvInline">合计 <b id="campSum">0</b> 关 · 通关 <b id="campClear">0</b></span>
+        <button id="clearLog" class="ghost small">清空记录</button>
+      </div>
+    </div>
+
+    <!-- 本关结算 -->
+    <div class="card result c12" id="resultCard" hidden>
+      <h3>本关结算<em id="rMeta">—</em></h3>
+      <div class="resOutcome" id="rOutcome">—</div>
+      <div class="resGrid">
+        <div><span>用时</span><b id="rSec">—</b></div>
+        <div><span>击杀</span><b id="rKills">—</b></div>
+        <div><span>死亡</span><b id="rDeaths">—</b></div>
+        <div><span>得分</span><b id="rScore">—</b></div>
+      </div>
+      <div class="resTypes" id="rTypes"></div>
+      <div class="resPick" id="rPick"></div>
+      <div class="resFoot"><span id="sCampNote">本次战役记录 <b id="sCamp">0</b> 条 · 已通 <b id="pCampDone">0</b> 关</span></div>
+    </div>
+
+  </aside>
+</main>
+
+<!-- ═══════════ 设置抽屉 ═══════════ -->
+<div class="settings" id="settings" hidden>
+  <div class="setHead"><span>设置</span><button id="setClose" class="ghost icon" aria-label="关闭">×</button></div>
+
+  <div class="setSub">对局控制</div>
+  <div class="ctl">
+    <button id="levelBtn" class="pick" aria-haspopup="dialog"><span>关卡</span><b id="levelVal">1</b><i>▾</i></button>
+    <button id="seedBtn" class="pick" aria-haspopup="dialog"><span>种子</span><b id="seedVal">1</b><i>▾</i></button>
+    <button id="randSeed" class="ghost">随机种子</button>
+    <button id="prevLv" class="ghost">上一关</button>
+    <button id="nextLv" class="ghost">下一关</button>
+    <button id="from1" class="ghost">从第 1 关开始</button>
+    <input id="level" type="hidden" value="1">
+    <input id="seed" type="hidden" value="1">
+  </div>
+
+  <div class="picker" id="levelPicker" hidden>
+    <div class="pkHead"><span>选择关卡 · 括号内为 60 组评测的平均通过率</span><button class="ghost icon" data-close="levelPicker">×</button></div>
+    <div class="pkGrid" id="levelGrid"></div>
+  </div>
+
+  <div class="picker" id="seedPicker" hidden>
+    <div class="pkHead"><span id="seedPickTitle">选择种子</span><button class="ghost icon" data-close="seedPicker">×</button></div>
+    <div class="pkList" id="seedList"></div>
+    <div class="pkFoot">数据来自 gateB 评测：每关两批各 30 个种子（1–30 / 101–130），共 60 组。✔ 通关 · ✘ 该种子未通关；秒数为通关耗时（失败的显示 —）</div>
+  </div>
+  <label class="chk"><input id="cont" type="checkbox" checked><span>连续闯关（通关后自动进下一关）</span></label>
+
+  <div class="setSub">声音与视觉</div>
+  <label class="chk"><input type="checkbox" id="optSfx" checked><span>音效（原版 ROM 序列，NES APU 还原）</span></label>
+  <label class="chk"><input type="checkbox" id="optBgm" checked><span>关卡开场曲（原版 ROM 序列，非循环）</span></label>
+  <label class="volRow"><span>主音量</span><input type="range" id="optVol" class="slider" min="0" max="100" value="70"><b id="volVal">70</b></label>
+  <label class="chk"><input type="checkbox" id="optHud"><span>AI 视觉叠加（标记框 / 弹道）</span></label>
+  <label class="chk"><input type="checkbox" id="optIntent"><span>AI 意向标注（战场准星 / 虚线 / 目标物）</span></label>
+  <label class="chk"><input type="checkbox" id="optDecor" checked><span>视口装饰（角标 / 告急边框）</span></label>
+  <label class="chk"><input type="checkbox" id="optPopup" checked><span>战场浮字（击毁提示 / 拾取提示）</span></label>
+
+  <div class="setSub">数据卡显隐</div>
+  <div class="setGrid">
+    <label class="chk"><input type="checkbox" data-card="battle" checked><span>战况</span></label>
+    <label class="chk"><input type="checkbox" data-card="replay" checked><span>时间回看</span></label>
+    <label class="chk"><input type="checkbox" data-card="score" checked><span>得分曲线</span></label>
+    <label class="chk"><input type="checkbox" data-card="enemy" checked><span>敌情明细</span></label>
+    <label class="chk"><input type="checkbox" data-card="inspector" checked><span>决策检查器</span></label>
+    <label class="chk"><input type="checkbox" data-card="legend" checked><span>图例</span></label>
+    <label class="chk"><input type="checkbox" data-card="log" checked><span>事件流</span></label>
+    <label class="chk"><input type="checkbox" data-card="campaign" checked><span>战役记录</span></label>
+  </div>
+
+  <div class="setSub">调试指标（原战术地图卡 12 项）</div>
+  <div class="miGrid">
+    <div class="mi"><span>关卡</span><b id="mStage">—</b></div>
+    <div class="mi"><span>种子</span><b id="mSeed">—</b></div>
+    <div class="mi"><span>阶段</span><b id="mPhase">—</b></div>
+    <div class="mi"><span>帧</span><b id="mFrame">—</b></div>
+    <div class="mi"><span>FPS</span><b id="mFps">—</b></div>
+    <div class="mi"><span>SSE</span><b id="mHz">—</b></div>
+    <div class="mi"><span>决策</span><b id="mMs">—</b></div>
+    <div class="mi"><span>击杀</span><b id="mKills">0</b></div>
+    <div class="mi"><span>待刷</span><b id="mLeft">—</b></div>
+    <div class="mi"><span>在场</span><b id="mActive">—</b></div>
+    <div class="mi"><span>备用</span><b id="mLives">—</b></div>
+    <div class="mi"><span>得分</span><b id="mScore">0</b></div>
+  </div>
+
+  <div class="setFoot">
+    <button id="resetCleared" class="ghost small">重置通关标记</button>
+    <span class="hint" id="setHint">空格 暂停/继续 · R 重开本关 · N 下一关</span>
+  </div>
+</div>
+
+<script src="levels.js?v=20261209f"></script>
+<script src="seeddata.js?v=20261209f"></script>
+<script src="chr.js?v=20261209f"></script>
+<script src="i18n.js?v=20261209f"></script>
+<script src="assets/nes-sound.js?v=20261209f"></script>
+<script src="app.js?v=20261209f"></script>
+</body>
+</html>
+
+
