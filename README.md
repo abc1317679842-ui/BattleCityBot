@@ -41,7 +41,7 @@ node server/live.mjs
 
 点顶部「开始」即开打。可点时间轴任意关卡直接跳关，也可指定种子。左侧是游戏，右侧实时显示：战况、本帧决策（含耗时与决策来源）、时间回看、敌情明细、事件流。支持中英文切换、音量控制、暂停与重开。
 
-**不想装 Node？** 从 [Releases](/releases) 下载平台便携包，解压即跑：
+**不想装 Node？** 从 [Releases](https://github.com/abc1317679842-ui/BattleCityBot/releases) 下载平台便携包，解压即跑：
 
 - `BattleCityBot-Windows-Portable.zip`（43 MB）
 - `BattleCityBot-macOS-Portable.zip`（83 MB）
